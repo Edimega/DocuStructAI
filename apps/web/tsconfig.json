@@ -1,0 +1,27 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@docustruct/core": ["../../packages/core/src/index.ts"],
+      "@docustruct/db": ["../../packages/db/src/index.ts"],
+      "@docustruct/storage": ["../../packages/storage/src/index.ts"],
+      "@docustruct/ai": ["../../packages/ai/src/index.ts"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

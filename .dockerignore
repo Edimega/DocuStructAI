@@ -1,0 +1,14 @@
+node_modules
+.next
+apps/web/.next
+apps/worker/dist
+dist
+coverage
+.git
+.DS_Store
+*.log
+.env
+.agent
+.claude
+.codex
+.opencode

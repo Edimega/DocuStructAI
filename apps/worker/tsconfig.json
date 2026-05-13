@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "../..",
+    "noEmit": false
+  },
+  "include": [
+    "src/**/*.ts",
+    "../../packages/core/src/**/*.ts",
+    "../../packages/ai/src/**/*.ts",
+    "../../packages/db/src/**/*.ts",
+    "../../packages/storage/src/**/*.ts"
+  ],
+  "exclude": [
+    "../../packages/**/*.test.ts",
+    "../../packages/evals/**"
+  ]
+}

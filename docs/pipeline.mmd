@@ -1,0 +1,13 @@
+flowchart LR
+  A["Usuario autenticado"] --> B["Upload PDF/imagen"]
+  B --> C["Validacion MIME, extension y tamano"]
+  C --> D["Storage privado MinIO/S3"]
+  D --> E["Job BullMQ"]
+  E --> F["Worker extrae texto/OCR"]
+  F --> G["OpenRouter o OCR local"]
+  G --> H["JSON estructurado"]
+  H --> I["Zod + reglas por schema"]
+  I --> J["Revision humana"]
+  J --> K["Correccion y auditoria"]
+  K --> L["Aprobacion o rechazo"]
+  L --> M["Export JSON/CSV"]
